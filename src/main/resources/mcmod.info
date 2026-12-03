@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "ghostkep",
+    "name": "Ghostkep Mod",
+    "description": "Mod umożliwiający tworzenie ghost blocków po naciśnięciu wybranego klawisza.",
+    "version": "2.0",
+    "mcversion": "1.8.9",
+    "authorList": ["Twoje Imię"],
+    "credits": "Dzięki społeczności Minecraft Forge",
+    "logoFile": "",
+    "url": "",
+    "updateUrl": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
