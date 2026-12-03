@@ -1,12 +1,12 @@
 [
   {
     "modid": "ghostkep",
-    "name": "Ghostkep Mod",
-    "description": "Mod umożliwiający tworzenie ghost blocków po naciśnięciu wybranego klawisza.",
-    "version": "2.0",
+    "name": "Ghostkep",
+    "description": "Client-side block removal toggle triggered by a configurable key.",
+    "version": "${version}",
     "mcversion": "1.8.9",
-    "authorList": ["Twoje Imię"],
-    "credits": "Dzięki społeczności Minecraft Forge",
+    "authorList": ["Ghostkep"],
+    "credits": "Minecraft Forge",
     "logoFile": "",
     "url": "",
     "updateUrl": "",
