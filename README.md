@@ -1,3 +1,5 @@
+![ClickGUI](ghostkep2.3ui.jpg)
+
 # Ghostkep 2.3
 
 Changes since version 2.2:
